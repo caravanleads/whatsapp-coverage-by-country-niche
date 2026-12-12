@@ -1,0 +1,726 @@
+niche_key,niche,country_code,country,companies,with_phone,with_email,whatsapp_confirmed
+car,Car importers,AU,Australia,4502,4447,1693,257
+car,Car importers,NL,Netherlands,2838,2788,1615,255
+car,Car importers,PL,Poland,2608,2552,1283,195
+car,Car importers,DE,Germany,1938,1910,957,168
+car,Car importers,RO,Romania,1824,1802,971,443
+car,Car importers,NG,Nigeria,1406,1398,138,589
+car,Car importers,UA,Ukraine,1119,1105,344,65
+car,Car importers,MX,Mexico,1095,1078,254,242
+car,Car importers,IQ,Iraq,1058,1027,60,317
+car,Car importers,SA,Saudi Arabia,969,960,145,225
+car,Car importers,AE,UAE,956,946,325,346
+car,Car importers,GH,Ghana,646,644,68,218
+car,Car importers,LY,Libya,549,533,24,180
+car,Car importers,JO,Jordan,512,505,60,141
+car,Car importers,KZ,Kazakhstan,476,470,180,107
+car,Car importers,LT,Lithuania,465,462,297,31
+car,Car importers,HN,Honduras,325,314,44,113
+car,Car importers,GE,Georgia,303,299,107,71
+car,Car importers,OM,Oman,200,198,40,62
+car,Car importers,KG,Kyrgyzstan,149,148,25,41
+car,Car importers,DO,Dominican Republic,140,140,24,50
+auto,Parts & tyres,SA,Saudi Arabia,3070,3058,191,1172
+auto,Parts & tyres,AE,UAE,1994,1990,417,727
+auto,Parts & tyres,MX,Mexico,1820,1806,112,357
+auto,Parts & tyres,PK,Pakistan,1478,1470,104,457
+auto,Parts & tyres,IQ,Iraq,1207,1190,41,370
+auto,Parts & tyres,NG,Nigeria,1032,1030,38,344
+auto,Parts & tyres,EG,Egypt,620,612,44,179
+auto,Parts & tyres,JO,Jordan,599,596,26,136
+auto,Parts & tyres,KZ,Kazakhstan,461,455,119,172
+auto,Parts & tyres,OM,Oman,432,429,24,182
+auto,Parts & tyres,KE,Kenya,423,420,86,140
+auto,Parts & tyres,GE,Georgia,409,407,49,95
+auto,Parts & tyres,LY,Libya,406,400,15,128
+auto,Parts & tyres,TZ,Tanzania,366,364,26,154
+auto,Parts & tyres,GH,Ghana,235,233,16,85
+auto,Parts & tyres,KW,Kuwait,202,198,51,67
+auto,Parts & tyres,UZ,Uzbekistan,187,186,25,9
+rental,Car rental,AE,UAE,1949,1934,623,697
+rental,Car rental,SA,Saudi Arabia,1849,1838,198,728
+rental,Car rental,QA,Qatar,480,479,103,182
+rental,Car rental,GE,Georgia,347,343,127,178
+rental,Car rental,AZ,Azerbaijan,233,231,79,125
+rental,Car rental,OM,Oman,224,221,39,120
+rental,Car rental,JO,Jordan,216,213,43,89
+rental,Car rental,KZ,Kazakhstan,213,212,60,80
+rental,Car rental,AM,Armenia,140,137,57,58
+rental,Car rental,UZ,Uzbekistan,88,88,19,7
+heavy,Heavy equipment,AE,UAE,2212,2202,912,746
+heavy,Heavy equipment,SA,Saudi Arabia,2123,2109,465,739
+heavy,Heavy equipment,EG,Egypt,540,533,81,141
+heavy,Heavy equipment,NG,Nigeria,374,372,85,145
+heavy,Heavy equipment,QA,Qatar,302,301,138,91
+heavy,Heavy equipment,IQ,Iraq,194,189,62,71
+heavy,Heavy equipment,KW,Kuwait,177,176,82,49
+heavy,Heavy equipment,JO,Jordan,171,171,34,53
+heavy,Heavy equipment,OM,Oman,104,103,27,40
+study,Study agents,IN,India,8251,7913,4258,4077
+study,Study agents,PK,Pakistan,3375,3341,1045,1851
+study,Study agents,AE,UAE,3032,2985,1445,941
+study,Study agents,NG,Nigeria,2850,2828,672,1223
+study,Study agents,BD,Bangladesh,1445,1436,505,844
+study,Study agents,NP,Nepal,1322,1313,519,410
+study,Study agents,EG,Egypt,942,917,244,375
+study,Study agents,PH,Philippines,647,629,195,64
+study,Study agents,KZ,Kazakhstan,612,603,191,200
+study,Study agents,GH,Ghana,604,597,158,244
+study,Study agents,LK,Sri Lanka,577,568,216,266
+study,Study agents,UZ,Uzbekistan,564,555,95,48
+study,Study agents,KE,Kenya,494,490,185,232
+study,Study agents,UG,Uganda,338,338,68,121
+study,Study agents,JO,Jordan,304,301,75,135
+study,Study agents,ZW,Zimbabwe,274,267,49,123
+schools,Schools,NG,Nigeria,3416,3381,644,835
+schools,Schools,PK,Pakistan,3142,3099,454,843
+schools,Schools,GH,Ghana,1237,1226,228,259
+schools,Schools,KE,Kenya,703,692,232,187
+schools,Schools,UG,Uganda,611,602,160,119
+schools,Schools,TZ,Tanzania,538,530,132,127
+schools,Schools,ZW,Zimbabwe,520,505,114,169
+schools,Schools,ZM,Zambia,335,331,48,75
+solar,Solar,PK,Pakistan,3631,3597,755,1958
+solar,Solar,NG,Nigeria,1558,1542,249,865
+solar,Solar,ZA,South Africa,1173,1157,624,389
+solar,Solar,MX,Mexico,963,937,278,277
+solar,Solar,IQ,Iraq,433,422,83,265
+solar,Solar,KE,Kenya,427,424,160,234
+solar,Solar,PH,Philippines,425,415,104,36
+solar,Solar,EG,Egypt,349,340,84,114
+solar,Solar,SA,Saudi Arabia,299,293,93,83
+solar,Solar,BD,Bangladesh,271,266,107,111
+solar,Solar,UG,Uganda,269,266,75,111
+solar,Solar,JO,Jordan,239,234,68,69
+solar,Solar,LB,Lebanon,238,232,45,121
+solar,Solar,ZM,Zambia,231,229,52,115
+solar,Solar,GH,Ghana,190,187,49,84
+solar,Solar,UZ,Uzbekistan,128,128,39,4
+cctv,CCTV & security,ZA,South Africa,1121,1115,498,300
+cctv,CCTV & security,PK,Pakistan,955,946,248,510
+cctv,CCTV & security,NG,Nigeria,858,851,159,364
+cctv,CCTV & security,KE,Kenya,395,394,152,180
+cctv,CCTV & security,GH,Ghana,329,328,57,154
+cctv,CCTV & security,TZ,Tanzania,180,180,48,107
+cctv,CCTV & security,UG,Uganda,154,154,45,80
+cctv,CCTV & security,ZM,Zambia,53,53,14,26
+phones,Phones,PK,Pakistan,3905,3886,174,1496
+phones,Phones,NG,Nigeria,2857,2841,146,1326
+phones,Phones,GH,Ghana,1876,1870,77,742
+phones,Phones,AE,UAE,1102,1095,218,509
+phones,Phones,KE,Kenya,903,900,116,399
+phones,Phones,ZA,South Africa,750,746,154,282
+phones,Phones,TZ,Tanzania,562,559,20,241
+phones,Phones,UG,Uganda,97,97,19,51
+timber,Timber buyers,TR,Turkey,3393,3354,941,0
+timber,Timber buyers,AE,UAE,2850,2826,1034,0
+timber,Timber buyers,EG,Egypt,2608,2575,184,0
+timber,Timber buyers,SA,Saudi Arabia,1258,1246,215,0
+timber,Timber buyers,MA,Morocco,628,618,157,0
+timber,Timber buyers,DZ,Algeria,547,541,42,0
+timber,Timber buyers,KZ,Kazakhstan,470,468,133,0
+timber,Timber buyers,UZ,Uzbekistan,176,172,35,0
+timber,Timber buyers,KG,Kyrgyzstan,118,117,20,0
+timber,Timber buyers,GE,Georgia,116,115,23,0
+timber,Timber buyers,AZ,Azerbaijan,75,75,15,0
+timber,Timber buyers,AM,Armenia,61,61,8,0
+timber,Timber buyers,MN,Mongolia,43,43,6,0
+timber,Timber buyers,TJ,Tajikistan,21,21,4,0
+tile,Tiles & sanitary,NG,Nigeria,770,763,49,301
+tile,Tiles & sanitary,EG,Egypt,594,589,43,137
+tile,Tiles & sanitary,SA,Saudi Arabia,583,577,108,201
+tile,Tiles & sanitary,IQ,Iraq,393,379,34,154
+tile,Tiles & sanitary,JO,Jordan,267,265,26,82
+tile,Tiles & sanitary,KE,Kenya,244,242,70,108
+tile,Tiles & sanitary,GH,Ghana,214,213,30,72
+tile,Tiles & sanitary,TZ,Tanzania,142,141,25,76
+furn,Furniture,EG,Egypt,734,719,77,232
+furn,Furniture,SA,Saudi Arabia,630,626,136,225
+furn,Furniture,PK,Pakistan,618,611,111,281
+furn,Furniture,IQ,Iraq,576,561,33,240
+furn,Furniture,AE,UAE,431,429,201,151
+furn,Furniture,KZ,Kazakhstan,366,362,101,138
+furn,Furniture,NG,Nigeria,353,351,56,168
+furn,Furniture,UZ,Uzbekistan,236,231,47,13
+furn,Furniture,AZ,Azerbaijan,150,145,49,77
+furn,Furniture,KG,Kyrgyzstan,96,95,15,52
+realty,Real estate,AE,UAE,2316,2290,1272,585
+realty,Real estate,GE,Georgia,787,773,269,382
+realty,Real estate,KZ,Kazakhstan,418,413,80,126
+realty,Real estate,UZ,Uzbekistan,334,328,46,22
+realty,Real estate,AM,Armenia,268,264,74,124
+realty,Real estate,AZ,Azerbaijan,225,220,53,109
+realty,Real estate,KG,Kyrgyzstan,197,196,41,89
+freight,Freight,AE,UAE,2973,2940,1274,714
+freight,Freight,SA,Saudi Arabia,1838,1801,573,553
+freight,Freight,KZ,Kazakhstan,576,569,256,126
+freight,Freight,IQ,Iraq,446,435,143,231
+freight,Freight,GE,Georgia,376,367,149,87
+freight,Freight,UZ,Uzbekistan,368,364,128,33
+freight,Freight,AZ,Azerbaijan,280,274,102,102
+freight,Freight,OM,Oman,250,246,94,72
+freight,Freight,AM,Armenia,219,215,82,69
+freight,Freight,KG,Kyrgyzstan,196,195,39,82
+pharma,Pharma,EG,Egypt,10607,10491,399,1998
+pharma,Pharma,NG,Nigeria,4297,4279,321,1143
+pharma,Pharma,PK,Pakistan,4282,4249,648,1214
+pharma,Pharma,IQ,Iraq,1531,1456,170,469
+pharma,Pharma,GH,Ghana,1420,1418,128,364
+pharma,Pharma,SA,Saudi Arabia,1238,1214,303,344
+pharma,Pharma,KE,Kenya,1212,1210,244,395
+pharma,Pharma,JO,Jordan,996,991,204,216
+horeca,Restaurants & cafes,EG,Egypt,13445,13216,182,1
+horeca,Restaurants & cafes,QA,Qatar,4903,4848,334,1064
+horeca,Restaurants & cafes,AE,UAE,4892,4852,1042,1355
+horeca,Restaurants & cafes,NG,Nigeria,4476,4446,169,0
+horeca,Restaurants & cafes,OM,Oman,2744,2706,114,672
+horeca,Restaurants & cafes,KE,Kenya,1602,1590,148,0
+horeca,Restaurants & cafes,GH,Ghana,1531,1526,81,0
+horeca,Restaurants & cafes,BH,Bahrain,1326,1308,88,92
+horeca,Restaurants & cafes,SA,Saudi Arabia,1322,1277,175,365
+horeca,Restaurants & cafes,KW,Kuwait,1094,1064,99,88
+garages,Auto repair & tyres,SA,Saudi Arabia,8596,8572,296,2748
+garages,Auto repair & tyres,AE,UAE,8077,8045,1177,2829
+garages,Auto repair & tyres,JO,Jordan,1837,1825,31,255
+garages,Auto repair & tyres,QA,Qatar,1734,1725,158,574
+garages,Auto repair & tyres,OM,Oman,1724,1714,79,581
+garages,Auto repair & tyres,BH,Bahrain,926,922,57,249
+garages,Auto repair & tyres,KW,Kuwait,652,644,53,186
+medical,Medical equipment,EG,Egypt,7027,6916,601,1822
+medical,Medical equipment,NG,Nigeria,3010,2995,622,1039
+medical,Medical equipment,AE,UAE,1836,1826,1035,316
+medical,Medical equipment,JO,Jordan,1803,1788,205,536
+medical,Medical equipment,SA,Saudi Arabia,1643,1632,478,424
+medical,Medical equipment,IQ,Iraq,1367,1311,151,506
+medical,Medical equipment,KE,Kenya,1313,1310,455,508
+medical,Medical equipment,GH,Ghana,1081,1075,234,357
+medical,Medical equipment,OM,Oman,834,830,198,359
+medical,Medical equipment,KW,Kuwait,603,592,165,143
+medical,Medical equipment,QA,Qatar,522,521,222,149
+medical,Medical equipment,BH,Bahrain,495,494,134,71
+contractors,Building contractors,AE,UAE,11689,11592,4215,2524
+contractors,Building contractors,SA,Saudi Arabia,3089,3031,1238,654
+contractors,Building contractors,QA,Qatar,2421,2408,833,556
+contractors,Building contractors,OM,Oman,1294,1282,319,410
+contractors,Building contractors,KW,Kuwait,919,910,294,221
+contractors,Building contractors,JO,Jordan,801,791,133,124
+contractors,Building contractors,BH,Bahrain,600,597,157,132
+mfg,Factories,AE,UAE,7036,6978,3556,1601
+mfg,Factories,EG,Egypt,3141,3095,420,782
+mfg,Factories,PK,Pakistan,2639,2612,833,761
+mfg,Factories,NG,Nigeria,1629,1607,264,512
+mfg,Factories,GH,Ghana,1201,1193,213,345
+mfg,Factories,OM,Oman,1012,1001,338,312
+mfg,Factories,SA,Saudi Arabia,946,932,409,214
+mfg,Factories,KE,Kenya,843,839,304,249
+mfg,Factories,IQ,Iraq,687,662,178,254
+mfg,Factories,QA,Qatar,483,479,226,104
+mfg,Factories,BH,Bahrain,301,300,111,52
+mfg,Factories,KW,Kuwait,281,277,125,51
+importers,Importers & wholesalers,EG,Egypt,5367,5312,596,408
+importers,Importers & wholesalers,PK,Pakistan,4218,4182,767,1052
+importers,Importers & wholesalers,NG,Nigeria,3239,3210,260,654
+importers,Importers & wholesalers,GH,Ghana,1265,1259,121,244
+importers,Importers & wholesalers,IQ,Iraq,914,892,175,110
+importers,Importers & wholesalers,KE,Kenya,902,895,145,123
+importers,Importers & wholesalers,UG,Uganda,638,635,85,98
+importers,Importers & wholesalers,TZ,Tanzania,614,605,101,134
+adagency,Advertising agencies,AE,UAE,8590,8404,3885,45
+adagency,Advertising agencies,SA,Saudi Arabia,2709,2621,981,1
+adagency,Advertising agencies,QA,Qatar,1195,1176,478,1
+adagency,Advertising agencies,OM,Oman,918,907,297,0
+adagency,Advertising agencies,BH,Bahrain,655,644,252,0
+adagency,Advertising agencies,KW,Kuwait,607,587,219,0
+build,Building materials,SA,Saudi Arabia,1989,1978,440,612
+build,Building materials,PK,Pakistan,1899,1886,321,664
+build,Building materials,NG,Nigeria,1668,1658,162,604
+build,Building materials,AE,UAE,1513,1510,776,308
+build,Building materials,OM,Oman,1197,1187,243,450
+build,Building materials,JO,Jordan,905,897,85,118
+build,Building materials,KE,Kenya,733,730,158,234
+build,Building materials,IQ,Iraq,686,674,81,247
+build,Building materials,BH,Bahrain,508,505,96,104
+build,Building materials,QA,Qatar,495,492,191,133
+build,Building materials,GH,Ghana,439,436,81,166
+build,Building materials,KW,Kuwait,394,390,123,107
+fashion,Fashion & apparel,NG,Nigeria,3115,3094,170,0
+fashion,Fashion & apparel,EG,Egypt,2008,1964,136,0
+fashion,Fashion & apparel,OM,Oman,1200,1186,78,541
+fashion,Fashion & apparel,KE,Kenya,1040,1031,108,0
+fashion,Fashion & apparel,QA,Qatar,927,918,125,341
+fashion,Fashion & apparel,BH,Bahrain,883,874,87,269
+fashion,Fashion & apparel,KW,Kuwait,836,821,143,272
+fashion,Fashion & apparel,AE,UAE,766,756,218,47
+fashion,Fashion & apparel,SA,Saudi Arabia,719,704,57,18
+travel,Travel agencies,AE,UAE,7059,6944,2301,1389
+travel,Travel agencies,SA,Saudi Arabia,1894,1869,413,384
+travel,Travel agencies,OM,Oman,1219,1206,316,349
+travel,Travel agencies,QA,Qatar,700,695,216,205
+travel,Travel agencies,KW,Kuwait,553,542,94,86
+travel,Travel agencies,BH,Bahrain,307,305,69,69
+3pl,Warehouses & 3PL,AE,UAE,3042,2990,1173,737
+3pl,Warehouses & 3PL,SA,Saudi Arabia,1354,1328,343,340
+3pl,Warehouses & 3PL,PK,Pakistan,1026,1017,253,0
+3pl,Warehouses & 3PL,OM,Oman,655,637,183,207
+3pl,Warehouses & 3PL,GH,Ghana,570,565,88,0
+3pl,Warehouses & 3PL,QA,Qatar,528,515,162,188
+3pl,Warehouses & 3PL,IQ,Iraq,410,402,83,0
+3pl,Warehouses & 3PL,BH,Bahrain,392,385,130,88
+3pl,Warehouses & 3PL,KW,Kuwait,353,343,101,73
+fitout,Fit-out & MEP,AE,UAE,6776,6722,3108,320
+fitout,Fit-out & MEP,SA,Saudi Arabia,1978,1957,691,2
+fitout,Fit-out & MEP,QA,Qatar,1316,1311,575,0
+fitout,Fit-out & MEP,OM,Oman,980,974,281,1
+fitout,Fit-out & MEP,KW,Kuwait,714,706,226,0
+fitout,Fit-out & MEP,BH,Bahrain,600,595,181,0
+finance,Banks,NG,Nigeria,1381,1340,384,0
+finance,Banks,PK,Pakistan,806,794,172,0
+finance,Banks,KE,Kenya,776,773,254,0
+finance,Banks,GH,Ghana,657,652,146,0
+finance,Banks,EG,Egypt,604,571,129,0
+finance,Banks,IQ,Iraq,449,441,84,0
+finance,Banks,KW,Kuwait,294,292,71,56
+finance,Banks,OM,Oman,288,286,64,60
+finance,Banks,BH,Bahrain,214,212,69,5
+finance,Banks,QA,Qatar,181,180,69,21
+carwash,Car wash & detailing,SA,Saudi Arabia,2166,2143,157,956
+carwash,Car wash & detailing,EG,Egypt,2097,2081,34,516
+carwash,Car wash & detailing,AE,UAE,1811,1795,372,723
+carwash,Car wash & detailing,OM,Oman,585,580,17,211
+carwash,Car wash & detailing,QA,Qatar,508,504,60,262
+carwash,Car wash & detailing,BH,Bahrain,360,358,25,146
+carwash,Car wash & detailing,KW,Kuwait,266,259,18,109
+textile,Textiles & uniforms,EG,Egypt,2271,2251,151,0
+textile,Textiles & uniforms,AE,UAE,1722,1706,412,0
+textile,Textiles & uniforms,PK,Pakistan,1349,1344,145,0
+textile,Textiles & uniforms,NG,Nigeria,1201,1201,36,0
+textile,Textiles & uniforms,SA,Saudi Arabia,1192,1177,62,0
+textile,Textiles & uniforms,QA,Qatar,545,540,53,0
+textile,Textiles & uniforms,KW,Kuwait,478,471,31,0
+textile,Textiles & uniforms,OM,Oman,466,462,41,0
+textile,Textiles & uniforms,BH,Bahrain,392,391,17,0
+homegoods,Home goods,NG,Nigeria,3403,3370,236,0
+homegoods,Home goods,OM,Oman,1321,1306,172,0
+homegoods,Home goods,GH,Ghana,1124,1118,102,0
+homegoods,Home goods,QA,Qatar,801,797,271,0
+homegoods,Home goods,IQ,Iraq,790,768,52,0
+homegoods,Home goods,KE,Kenya,746,737,167,0
+homegoods,Home goods,KW,Kuwait,495,487,108,0
+homegoods,Home goods,BH,Bahrain,464,457,96,0
+interior,Interior design & decor,AE,UAE,4266,4203,1583,1435
+interior,Interior design & decor,SA,Saudi Arabia,2094,2077,296,867
+interior,Interior design & decor,QA,Qatar,804,800,261,320
+interior,Interior design & decor,OM,Oman,780,776,145,352
+interior,Interior design & decor,KW,Kuwait,574,566,112,211
+interior,Interior design & decor,BH,Bahrain,413,408,99,132
+grocery,Supermarkets & groceries,AE,UAE,1552,1549,84,147
+grocery,Supermarkets & groceries,EG,Egypt,1044,1030,8,85
+grocery,Supermarkets & groceries,NG,Nigeria,878,871,42,130
+grocery,Supermarkets & groceries,SA,Saudi Arabia,655,648,29,95
+grocery,Supermarkets & groceries,PK,Pakistan,655,649,46,148
+grocery,Supermarkets & groceries,QA,Qatar,510,508,20,40
+grocery,Supermarkets & groceries,OM,Oman,495,493,26,87
+grocery,Supermarkets & groceries,KW,Kuwait,262,257,19,35
+grocery,Supermarkets & groceries,BH,Bahrain,231,229,13,28
+grocery,Supermarkets & groceries,KE,Kenya,218,215,9,34
+salons,Beauty salons & spas,AE,UAE,2979,2953,500,905
+salons,Beauty salons & spas,SA,Saudi Arabia,1462,1449,79,343
+salons,Beauty salons & spas,OM,Oman,1377,1354,42,51
+salons,Beauty salons & spas,KW,Kuwait,829,817,40,32
+salons,Beauty salons & spas,QA,Qatar,714,702,74,26
+salons,Beauty salons & spas,BH,Bahrain,552,545,37,21
+metalfab,Metal fabrication,AE,UAE,2418,2404,1019,691
+metalfab,Metal fabrication,SA,Saudi Arabia,1161,1151,228,424
+metalfab,Metal fabrication,QA,Qatar,356,354,156,110
+metalfab,Metal fabrication,OM,Oman,352,351,70,144
+metalfab,Metal fabrication,BH,Bahrain,316,316,89,80
+metalfab,Metal fabrication,KW,Kuwait,212,206,49,52
+packaging,Packaging & printing,EG,Egypt,2210,2186,240,484
+packaging,Packaging & printing,AE,UAE,1598,1580,782,436
+packaging,Packaging & printing,SA,Saudi Arabia,1032,1023,256,464
+packaging,Packaging & printing,NG,Nigeria,975,968,134,304
+packaging,Packaging & printing,OM,Oman,606,600,112,305
+packaging,Packaging & printing,JO,Jordan,583,582,118,147
+packaging,Packaging & printing,KW,Kuwait,340,338,84,126
+packaging,Packaging & printing,QA,Qatar,299,298,141,106
+packaging,Packaging & printing,BH,Bahrain,209,208,76,64
+perfume,Perfume & oud,AE,UAE,2380,2349,603,545
+perfume,Perfume & oud,SA,Saudi Arabia,1128,1113,247,320
+perfume,Perfume & oud,OM,Oman,634,625,85,291
+perfume,Perfume & oud,QA,Qatar,436,429,115,211
+perfume,Perfume & oud,KW,Kuwait,401,395,95,141
+perfume,Perfume & oud,BH,Bahrain,253,251,56,54
+comphw,Computers & IT hardware,PK,Pakistan,1721,1708,334,611
+comphw,Computers & IT hardware,NG,Nigeria,1422,1413,163,480
+comphw,Computers & IT hardware,EG,Egypt,976,966,166,279
+comphw,Computers & IT hardware,AE,UAE,477,473,228,147
+comphw,Computers & IT hardware,GH,Ghana,472,471,66,185
+comphw,Computers & IT hardware,KE,Kenya,445,441,154,182
+comphw,Computers & IT hardware,IQ,Iraq,344,331,49,125
+comphw,Computers & IT hardware,OM,Oman,284,283,84,144
+comphw,Computers & IT hardware,KW,Kuwait,198,197,51,79
+comphw,Computers & IT hardware,QA,Qatar,192,191,81,85
+comphw,Computers & IT hardware,BH,Bahrain,191,188,61,63
+comphw,Computers & IT hardware,SA,Saudi Arabia,189,188,51,59
+itco,IT companies,AE,UAE,4072,3869,2399,872
+itco,IT companies,SA,Saudi Arabia,1120,1095,594,227
+itco,IT companies,QA,Qatar,717,692,404,183
+itco,IT companies,OM,Oman,571,559,280,182
+itco,IT companies,JO,Jordan,477,465,245,109
+itco,IT companies,KW,Kuwait,378,371,194,106
+itco,IT companies,BH,Bahrain,262,258,148,64
+hotels,Hotels & apartments,NG,Nigeria,1127,1111,199,341
+hotels,Hotels & apartments,AE,UAE,1019,1000,389,148
+hotels,Hotels & apartments,SA,Saudi Arabia,954,949,150,306
+hotels,Hotels & apartments,EG,Egypt,555,550,113,135
+hotels,Hotels & apartments,KE,Kenya,511,511,170,179
+hotels,Hotels & apartments,OM,Oman,459,456,62,157
+hotels,Hotels & apartments,GH,Ghana,221,219,49,77
+hotels,Hotels & apartments,QA,Qatar,171,169,100,25
+hotels,Hotels & apartments,KW,Kuwait,167,165,36,30
+hotels,Hotels & apartments,BH,Bahrain,141,141,59,21
+fitness,Fitness & sports clubs,AE,UAE,2741,2703,876,1069
+fitness,Fitness & sports clubs,SA,Saudi Arabia,1084,1055,160,512
+fitness,Fitness & sports clubs,KW,Kuwait,491,480,72,156
+fitness,Fitness & sports clubs,OM,Oman,487,478,49,234
+fitness,Fitness & sports clubs,QA,Qatar,412,406,88,216
+fitness,Fitness & sports clubs,BH,Bahrain,358,351,38,14
+propserv,Property services,AE,UAE,3923,3889,1842,1085
+propserv,Property services,SA,Saudi Arabia,1686,1661,380,581
+propserv,Property services,QA,Qatar,479,476,212,130
+propserv,Property services,OM,Oman,381,377,118,145
+propserv,Property services,BH,Bahrain,366,363,128,98
+propserv,Property services,KW,Kuwait,266,263,69,70
+bizsetup,Company setup & PRO,AE,UAE,3486,3456,1430,1094
+bizsetup,Company setup & PRO,SA,Saudi Arabia,1080,1065,396,343
+bizsetup,Company setup & PRO,QA,Qatar,713,708,304,224
+bizsetup,Company setup & PRO,OM,Oman,510,501,149,190
+bizsetup,Company setup & PRO,BH,Bahrain,471,470,146,142
+bizsetup,Company setup & PRO,KW,Kuwait,433,424,121,135
+telecom,Telecom,NG,Nigeria,1364,1328,313,200
+telecom,Telecom,EG,Egypt,838,825,302,75
+telecom,Telecom,KE,Kenya,725,716,207,109
+telecom,Telecom,IQ,Iraq,553,540,81,102
+telecom,Telecom,SA,Saudi Arabia,377,368,157,20
+telecom,Telecom,AE,UAE,284,282,174,27
+telecom,Telecom,OM,Oman,219,217,101,62
+telecom,Telecom,QA,Qatar,210,206,127,50
+telecom,Telecom,KW,Kuwait,124,123,56,25
+telecom,Telecom,BH,Bahrain,123,122,63,26
+laundry,Laundry & dry cleaning,AE,UAE,2074,2067,339,699
+laundry,Laundry & dry cleaning,SA,Saudi Arabia,984,978,51,333
+laundry,Laundry & dry cleaning,QA,Qatar,705,702,64,334
+laundry,Laundry & dry cleaning,OM,Oman,518,514,15,210
+laundry,Laundry & dry cleaning,KW,Kuwait,479,474,27,136
+laundry,Laundry & dry cleaning,BH,Bahrain,336,333,23,136
+cardeal,Car dealers,AE,UAE,2896,2874,635,985
+cardeal,Car dealers,SA,Saudi Arabia,1980,1975,166,487
+elecwh,Electrical,AE,UAE,797,795,354,212
+elecwh,Electrical,NG,Nigeria,735,731,48,291
+elecwh,Electrical,SA,Saudi Arabia,707,703,152,209
+elecwh,Electrical,EG,Egypt,635,631,95,159
+elecwh,Electrical,IQ,Iraq,444,436,51,194
+elecwh,Electrical,KE,Kenya,288,287,64,87
+elecwh,Electrical,OM,Oman,264,264,83,91
+elecwh,Electrical,QA,Qatar,252,251,127,65
+elecwh,Electrical,KW,Kuwait,195,195,47,55
+elecwh,Electrical,BH,Bahrain,165,165,51,35
+food,Food & FMCG,NG,Nigeria,1236,1224,84,357
+food,Food & FMCG,AE,UAE,1187,1169,518,283
+food,Food & FMCG,SA,Saudi Arabia,744,733,178,213
+food,Food & FMCG,EG,Egypt,470,460,108,117
+food,Food & FMCG,KE,Kenya,357,349,81,107
+food,Food & FMCG,GH,Ghana,273,273,28,74
+food,Food & FMCG,OM,Oman,273,267,89,72
+food,Food & FMCG,JO,Jordan,238,235,47,40
+food,Food & FMCG,QA,Qatar,235,233,94,52
+food,Food & FMCG,KW,Kuwait,180,179,69,46
+food,Food & FMCG,IQ,Iraq,137,132,36,51
+food,Food & FMCG,BH,Bahrain,117,116,36,17
+engcons,Engineering consultants,AE,UAE,2530,2500,1224,274
+engcons,Engineering consultants,SA,Saudi Arabia,1664,1632,730,1
+engcons,Engineering consultants,OM,Oman,570,560,193,0
+engcons,Engineering consultants,QA,Qatar,406,404,207,0
+engcons,Engineering consultants,KW,Kuwait,379,371,145,0
+engcons,Engineering consultants,BH,Bahrain,219,213,86,0
+events,Events & exhibitions,AE,UAE,3226,3175,1467,0
+events,Events & exhibitions,SA,Saudi Arabia,1429,1399,439,0
+events,Events & exhibitions,QA,Qatar,390,389,160,0
+events,Events & exhibitions,OM,Oman,238,236,78,0
+events,Events & exhibitions,BH,Bahrain,199,197,62,0
+events,Events & exhibitions,KW,Kuwait,157,155,49,0
+joinery,Joinery & kitchens,SA,Saudi Arabia,1263,1257,178,570
+joinery,Joinery & kitchens,AE,UAE,1039,1035,358,376
+joinery,Joinery & kitchens,OM,Oman,296,292,40,138
+joinery,Joinery & kitchens,QA,Qatar,216,216,69,81
+joinery,Joinery & kitchens,KW,Kuwait,213,211,39,80
+joinery,Joinery & kitchens,BH,Bahrain,174,173,25,58
+fmc,Facility management,AE,UAE,3237,3218,1358,859
+fmc,Facility management,SA,Saudi Arabia,734,725,214,215
+fmc,Facility management,QA,Qatar,604,598,226,172
+fmc,Facility management,OM,Oman,246,245,57,103
+fmc,Facility management,BH,Bahrain,236,236,58,82
+fmc,Facility management,KW,Kuwait,185,185,68,44
+footwear,Footwear & leather goods,NG,Nigeria,1352,1345,62,0
+footwear,Footwear & leather goods,PK,Pakistan,1302,1285,287,0
+footwear,Footwear & leather goods,EG,Egypt,794,787,59,0
+footwear,Footwear & leather goods,AE,UAE,486,483,167,157
+footwear,Footwear & leather goods,SA,Saudi Arabia,352,345,49,113
+footwear,Footwear & leather goods,KE,Kenya,269,268,37,0
+footwear,Footwear & leather goods,OM,Oman,118,118,29,49
+footwear,Footwear & leather goods,KW,Kuwait,63,63,17,14
+footwear,Footwear & leather goods,QA,Qatar,62,61,23,21
+footwear,Footwear & leather goods,BH,Bahrain,52,50,7,20
+bakery,Bakeries & sweets,AE,UAE,1147,1139,199,403
+bakery,Bakeries & sweets,SA,Saudi Arabia,864,843,59,350
+bakery,Bakeries & sweets,OM,Oman,764,757,44,328
+bakery,Bakeries & sweets,KW,Kuwait,597,587,49,166
+bakery,Bakeries & sweets,QA,Qatar,508,503,51,216
+bakery,Bakeries & sweets,BH,Bahrain,380,377,42,114
+water,Water treatment,SA,Saudi Arabia,1026,1020,167,427
+water,Water treatment,PK,Pakistan,854,850,191,0
+water,Water treatment,AE,UAE,825,822,402,225
+water,Water treatment,EG,Egypt,674,667,91,0
+water,Water treatment,NG,Nigeria,396,392,74,0
+water,Water treatment,OM,Oman,196,194,46,76
+water,Water treatment,QA,Qatar,146,146,78,44
+water,Water treatment,BH,Bahrain,92,91,28,27
+water,Water treatment,KW,Kuwait,67,67,32,17
+electro,Electronics & appliances,EG,Egypt,1147,1136,150,316
+electro,Electronics & appliances,SA,Saudi Arabia,799,794,180,251
+electro,Electronics & appliances,IQ,Iraq,521,509,74,230
+electro,Electronics & appliances,AE,UAE,502,499,244,98
+electro,Electronics & appliances,NG,Nigeria,500,497,85,206
+electro,Electronics & appliances,KE,Kenya,300,299,95,112
+electro,Electronics & appliances,GH,Ghana,245,243,48,104
+jewel,Jewellery & watches,AE,UAE,1236,1228,314,263
+jewel,Jewellery & watches,SA,Saudi Arabia,777,760,90,255
+jewel,Jewellery & watches,OM,Oman,572,567,52,44
+jewel,Jewellery & watches,QA,Qatar,404,399,38,87
+jewel,Jewellery & watches,KW,Kuwait,358,356,53,13
+jewel,Jewellery & watches,BH,Bahrain,291,288,45,9
+gifts,Corporate gifts,SA,Saudi Arabia,1416,1394,204,790
+gifts,Corporate gifts,AE,UAE,1327,1314,465,535
+gifts,Corporate gifts,OM,Oman,603,593,85,308
+gifts,Corporate gifts,KW,Kuwait,405,396,102,158
+gifts,Corporate gifts,QA,Qatar,383,378,103,175
+gifts,Corporate gifts,BH,Bahrain,277,269,47,105
+plastics,Plastics & polymers,EG,Egypt,1360,1347,133,171
+plastics,Plastics & polymers,PK,Pakistan,1280,1271,220,372
+plastics,Plastics & polymers,NG,Nigeria,509,500,58,88
+plastics,Plastics & polymers,SA,Saudi Arabia,204,199,41,1
+plastics,Plastics & polymers,AE,UAE,170,169,87,0
+plastics,Plastics & polymers,QA,Qatar,138,138,74,30
+plastics,Plastics & polymers,OM,Oman,124,124,41,40
+plastics,Plastics & polymers,KW,Kuwait,79,79,30,19
+plastics,Plastics & polymers,BH,Bahrain,70,69,20,16
+autoelec,Auto electrics & audio,SA,Saudi Arabia,2222,2213,99,784
+autoelec,Auto electrics & audio,AE,UAE,1563,1560,401,535
+training,Training centres,AE,UAE,1380,1365,726,376
+training,Training centres,SA,Saudi Arabia,1105,1071,483,350
+training,Training centres,OM,Oman,346,337,125,109
+training,Training centres,QA,Qatar,323,318,147,111
+training,Training centres,KW,Kuwait,321,314,133,91
+training,Training centres,BH,Bahrain,288,285,104,71
+recruit,Recruitment & staffing,AE,UAE,1493,1467,777,331
+recruit,Recruitment & staffing,SA,Saudi Arabia,999,981,398,221
+recruit,Recruitment & staffing,QA,Qatar,399,395,150,109
+recruit,Recruitment & staffing,OM,Oman,373,372,130,126
+recruit,Recruitment & staffing,KW,Kuwait,292,290,100,69
+recruit,Recruitment & staffing,BH,Bahrain,263,261,102,53
+office,Stationery,AE,UAE,982,976,380,305
+office,Stationery,EG,Egypt,843,834,92,1
+office,Stationery,SA,Saudi Arabia,708,705,115,285
+office,Stationery,KE,Kenya,295,294,70,0
+office,Stationery,NG,Nigeria,240,239,32,0
+office,Stationery,OM,Oman,192,189,52,83
+office,Stationery,QA,Qatar,156,155,53,62
+office,Stationery,KW,Kuwait,148,146,47,52
+office,Stationery,BH,Bahrain,142,141,41,50
+coffee,Coffee,AE,UAE,1080,1061,314,339
+coffee,Coffee,SA,Saudi Arabia,851,788,156,357
+coffee,Coffee,OM,Oman,544,508,55,204
+coffee,Coffee,QA,Qatar,248,244,65,92
+coffee,Coffee,KW,Kuwait,245,216,51,76
+coffee,Coffee,BH,Bahrain,225,206,33,64
+callctr,Call centres & BPO,PK,Pakistan,1623,1590,466,0
+callctr,Call centres & BPO,NG,Nigeria,520,510,133,0
+callctr,Call centres & BPO,EG,Egypt,355,334,83,0
+callctr,Call centres & BPO,KE,Kenya,277,274,76,0
+callctr,Call centres & BPO,IQ,Iraq,130,128,8,0
+callctr,Call centres & BPO,GH,Ghana,99,97,18,0
+callctr,Call centres & BPO,QA,Qatar,70,70,30,26
+callctr,Call centres & BPO,OM,Oman,57,55,12,13
+callctr,Call centres & BPO,KW,Kuwait,41,40,9,5
+callctr,Call centres & BPO,BH,Bahrain,33,32,13,7
+butcher,Butchers & meat,EG,Egypt,606,601,16,120
+butcher,Butchers & meat,PK,Pakistan,524,522,17,137
+butcher,Butchers & meat,JO,Jordan,446,443,5,85
+butcher,Butchers & meat,KE,Kenya,314,312,16,72
+butcher,Butchers & meat,IQ,Iraq,214,210,0,48
+butcher,Butchers & meat,NG,Nigeria,208,206,17,79
+butcher,Butchers & meat,GH,Ghana,135,135,8,39
+butcher,Butchers & meat,TZ,Tanzania,126,126,4,31
+butcher,Butchers & meat,UG,Uganda,76,76,4,15
+lube,Lubricants,SA,Saudi Arabia,1012,1002,114,340
+lube,Lubricants,AE,UAE,500,498,245,139
+lube,Lubricants,PK,Pakistan,375,372,47,66
+lube,Lubricants,OM,Oman,245,243,41,56
+lube,Lubricants,NG,Nigeria,179,178,31,16
+lube,Lubricants,IQ,Iraq,169,164,14,30
+lube,Lubricants,JO,Jordan,115,115,14,7
+lube,Lubricants,KE,Kenya,91,89,31,13
+lube,Lubricants,KW,Kuwait,72,69,25,15
+lube,Lubricants,GH,Ghana,66,66,11,9
+lube,Lubricants,BH,Bahrain,44,44,7,7
+lube,Lubricants,QA,Qatar,25,25,11,4
+moto,Motorcycles & tricycles,EG,Egypt,646,641,16,207
+moto,Motorcycles & tricycles,PK,Pakistan,290,286,31,102
+moto,Motorcycles & tricycles,NG,Nigeria,245,244,12,83
+moto,Motorcycles & tricycles,TZ,Tanzania,141,141,10,63
+moto,Motorcycles & tricycles,KE,Kenya,122,121,18,46
+moto,Motorcycles & tricycles,GH,Ghana,104,103,8,34
+moto,Motorcycles & tricycles,UG,Uganda,58,58,5,13
+bev,Beverages,NG,Nigeria,1256,1252,54,104
+bev,Beverages,KE,Kenya,413,408,62,50
+bev,Beverages,GH,Ghana,380,379,23,50
+bev,Beverages,EG,Egypt,228,225,33,17
+bev,Beverages,OM,Oman,193,191,38,71
+bev,Beverages,KW,Kuwait,93,92,24,24
+bev,Beverages,AE,UAE,74,73,33,0
+bev,Beverages,SA,Saudi Arabia,74,71,9,0
+bev,Beverages,BH,Bahrain,56,54,9,10
+bev,Beverages,QA,Qatar,47,46,14,9
+optics,Opticians,AE,UAE,737,735,137,261
+optics,Opticians,SA,Saudi Arabia,672,666,60,235
+optics,Opticians,QA,Qatar,224,222,46,97
+optics,Opticians,KW,Kuwait,216,216,25,59
+optics,Opticians,OM,Oman,202,202,12,71
+optics,Opticians,BH,Bahrain,101,100,16,31
+produce,Fruit,OM,Oman,310,305,35,106
+produce,Fruit,QA,Qatar,215,210,50,71
+produce,Fruit,KW,Kuwait,138,137,28,42
+produce,Fruit,BH,Bahrain,127,127,18,31
+cosm,Cosmetics,NG,Nigeria,653,650,68,314
+cosm,Cosmetics,MX,Mexico,539,519,62,0
+cosm,Cosmetics,SA,Saudi Arabia,410,400,74,1
+cosm,Cosmetics,GH,Ghana,308,308,35,138
+cosm,Cosmetics,AE,UAE,224,219,95,60
+cosm,Cosmetics,OM,Oman,184,182,28,15
+cosm,Cosmetics,KE,Kenya,182,182,34,78
+cosm,Cosmetics,JO,Jordan,140,136,25,47
+cosm,Cosmetics,KW,Kuwait,102,98,32,9
+cosm,Cosmetics,BH,Bahrain,43,43,10,2
+cosm,Cosmetics,QA,Qatar,42,42,14,3
+gensets,Generators & UPS,PK,Pakistan,641,638,179,0
+gensets,Generators & UPS,AE,UAE,573,569,306,156
+gensets,Generators & UPS,SA,Saudi Arabia,472,470,164,147
+gensets,Generators & UPS,NG,Nigeria,456,448,84,0
+gensets,Generators & UPS,IQ,Iraq,206,202,55,0
+gensets,Generators & UPS,QA,Qatar,184,184,83,51
+gensets,Generators & UPS,OM,Oman,138,137,59,42
+gensets,Generators & UPS,KW,Kuwait,101,101,34,27
+gensets,Generators & UPS,BH,Bahrain,96,96,32,25
+machshop,Machine shops & CNC,AE,UAE,931,929,287,333
+machshop,Machine shops & CNC,SA,Saudi Arabia,881,875,111,307
+machshop,Machine shops & CNC,EG,Egypt,465,463,40,0
+machshop,Machine shops & CNC,PK,Pakistan,395,394,28,0
+machshop,Machine shops & CNC,IQ,Iraq,77,77,14,0
+scrap,Scrap metal & recycling,AE,UAE,771,766,233,221
+scrap,Scrap metal & recycling,PK,Pakistan,491,486,40,1
+scrap,Scrap metal & recycling,SA,Saudi Arabia,348,347,88,102
+scrap,Scrap metal & recycling,NG,Nigeria,321,320,48,0
+scrap,Scrap metal & recycling,EG,Egypt,164,160,31,0
+scrap,Scrap metal & recycling,QA,Qatar,144,144,43,68
+scrap,Scrap metal & recycling,OM,Oman,128,127,17,43
+scrap,Scrap metal & recycling,BH,Bahrain,117,117,12,25
+scrap,Scrap metal & recycling,KW,Kuwait,23,21,10,7
+uaetrade,UAE trading companies,AE,UAE,2915,2874,1083,694
+pets,Pet shops & vets,AE,UAE,1107,1098,412,441
+pets,Pet shops & vets,SA,Saudi Arabia,554,549,65,261
+pets,Pet shops & vets,QA,Qatar,231,231,76,91
+pets,Pet shops & vets,OM,Oman,221,220,23,98
+pets,Pet shops & vets,BH,Bahrain,217,216,35,62
+pets,Pet shops & vets,KW,Kuwait,177,176,33,58
+lawacct,Lawyers & accountants,KW,Kuwait,797,785,186,0
+lawacct,Lawyers & accountants,OM,Oman,731,724,192,0
+lawacct,Lawyers & accountants,QA,Qatar,565,558,300,0
+lawacct,Lawyers & accountants,BH,Bahrain,549,548,202,0
+agro,Agro inputs,NG,Nigeria,395,394,42,114
+agro,Agro inputs,KE,Kenya,392,392,69,90
+agro,Agro inputs,PK,Pakistan,365,362,56,124
+agro,Agro inputs,EG,Egypt,283,280,53,51
+agro,Agro inputs,UG,Uganda,144,144,31,35
+agro,Agro inputs,GH,Ghana,120,120,24,35
+agro,Agro inputs,TZ,Tanzania,118,118,16,38
+developers,Real estate developers,SA,Saudi Arabia,931,910,321,247
+developers,Real estate developers,AE,UAE,751,742,392,145
+developers,Real estate developers,OM,Oman,305,299,120,123
+developers,Real estate developers,QA,Qatar,159,156,72,30
+developers,Real estate developers,KW,Kuwait,143,141,63,23
+developers,Real estate developers,BH,Bahrain,119,117,43,19
+sports,Sporting goods,PK,Pakistan,521,516,115,0
+sports,Sporting goods,AE,UAE,463,461,174,141
+sports,Sporting goods,NG,Nigeria,304,301,26,0
+sports,Sporting goods,EG,Egypt,240,237,38,0
+sports,Sporting goods,SA,Saudi Arabia,203,200,55,61
+sports,Sporting goods,QA,Qatar,97,95,33,45
+sports,Sporting goods,KE,Kenya,93,93,21,0
+sports,Sporting goods,OM,Oman,90,88,15,35
+sports,Sporting goods,BH,Bahrain,79,79,12,24
+sports,Sporting goods,KW,Kuwait,77,76,22,20
+caracc,Car accessories,SA,Saudi Arabia,1335,1328,45,508
+caracc,Car accessories,AE,UAE,783,781,90,327
+chem,Chemicals,PK,Pakistan,901,892,315,0
+chem,Chemicals,NG,Nigeria,705,695,101,0
+chem,Chemicals,QA,Qatar,265,265,133,0
+chem,Chemicals,OM,Oman,153,153,73,0
+chem,Chemicals,BH,Bahrain,121,121,47,0
+chem,Chemicals,KW,Kuwait,87,85,36,0
+trucking,Trucking & transport,AE,UAE,838,827,416,220
+trucking,Trucking & transport,SA,Saudi Arabia,750,747,178,223
+trucking,Trucking & transport,OM,Oman,197,195,67,65
+trucking,Trucking & transport,QA,Qatar,160,159,72,54
+trucking,Trucking & transport,KW,Kuwait,122,122,42,40
+trucking,Trucking & transport,BH,Bahrain,65,65,32,19
+concrete,Concrete & blocks,AE,UAE,523,518,237,103
+concrete,Concrete & blocks,PK,Pakistan,400,396,82,0
+concrete,Concrete & blocks,NG,Nigeria,316,314,39,0
+concrete,Concrete & blocks,SA,Saudi Arabia,314,311,100,96
+concrete,Concrete & blocks,QA,Qatar,139,139,73,25
+concrete,Concrete & blocks,OM,Oman,112,111,43,33
+concrete,Concrete & blocks,KW,Kuwait,64,64,26,8
+concrete,Concrete & blocks,BH,Bahrain,60,60,32,11
+usedparts,Used auto parts,SA,Saudi Arabia,1095,1091,72,357
+usedparts,Used auto parts,AE,UAE,652,649,108,214
+truckparts,Truck parts,SA,Saudi Arabia,1016,1015,100,339
+truckparts,Truck parts,AE,UAE,740,737,239,174
+carexport,Car exporters,AE,UAE,836,834,380,261
+carexport,Car exporters,SA,Saudi Arabia,544,541,133,166
+oilgas,Oil & gas equipment,AE,UAE,845,834,523,80
+oilgas,Oil & gas equipment,SA,Saudi Arabia,216,207,125,23
+oilgas,Oil & gas equipment,OM,Oman,178,173,99,26
+oilgas,Oil & gas equipment,QA,Qatar,173,172,116,39
+oilgas,Oil & gas equipment,KW,Kuwait,148,146,74,13
+oilgas,Oil & gas equipment,BH,Bahrain,53,52,33,6
+mro,Industrial supplies,OM,Oman,473,467,157,0
+mro,Industrial supplies,KW,Kuwait,465,456,131,0
+mro,Industrial supplies,QA,Qatar,304,304,130,0
+mro,Industrial supplies,BH,Bahrain,226,224,79,0
+lifts,Lifts & escalators,SA,Saudi Arabia,513,510,165,193
+lifts,Lifts & escalators,AE,UAE,373,371,199,104
+lifts,Lifts & escalators,KW,Kuwait,89,87,26,30
+lifts,Lifts & escalators,QA,Qatar,88,88,42,27
+lifts,Lifts & escalators,OM,Oman,61,60,26,29
+lifts,Lifts & escalators,BH,Bahrain,32,32,13,6
+horecasup,Hospitality supplies,AE,UAE,409,407,222,0
+horecasup,Hospitality supplies,OM,Oman,203,202,39,0
+horecasup,Hospitality supplies,QA,Qatar,155,153,69,0
+horecasup,Hospitality supplies,SA,Saudi Arabia,140,139,33,0
+horecasup,Hospitality supplies,BH,Bahrain,134,130,26,0
+horecasup,Hospitality supplies,KW,Kuwait,114,113,19,0
+ppe,PPE & fire safety,QA,Qatar,310,308,190,0
+ppe,PPE & fire safety,OM,Oman,220,219,94,0
+ppe,PPE & fire safety,KW,Kuwait,162,162,60,0
+ppe,PPE & fire safety,BH,Bahrain,136,136,54,0
+ghacc,Phone accessories,GH,Ghana,363,362,42,167
