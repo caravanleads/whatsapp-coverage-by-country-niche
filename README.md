@@ -69,7 +69,7 @@ Source: Caravan Leads own collection from public business listings, 94 niche dat
 - Records are collected from public business directories and maps listings; each record has a company name, city and at least one contact channel.
 - WhatsApp status is checked per phone number. A number not marked confirmed may still use WhatsApp: it was not checked or the check did not pass.
 - Counts per country and niche are in the open file caravanleads_country_niche_counts.csv (no phone numbers or personal data).
-- Live version of the figures: caravanleads.com/facts
+- Live version of the figures: https://caravanleads.com/facts
 
 Contact: andrey@caravanleads.com
 
